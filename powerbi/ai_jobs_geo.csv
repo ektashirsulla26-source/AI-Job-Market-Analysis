@@ -1,0 +1,21 @@
+company_location,job_count,avg_salary,avg_benefits,iso_code
+Australia,732,118239.0,7.52,AU
+Austria,765,85175.0,7.52,AT
+Canada,769,114253.0,7.57,CA
+China,763,84899.0,7.52,CN
+Denmark,778,165652.0,7.6,DK
+Finland,733,88726.0,7.54,FI
+France,769,114411.0,7.51,FR
+Germany,814,121810.0,7.49,DE
+India,754,84236.0,7.57,IN
+Ireland,750,86061.0,7.39,IE
+Israel,751,86990.0,7.53,IL
+Japan,733,86861.0,7.47,JP
+Netherlands,731,126750.0,7.51,NL
+Norway,721,159491.0,7.48,NO
+Singapore,764,128004.0,7.48,SG
+South Korea,722,85843.0,7.42,KR
+Sweden,752,123560.0,7.5,SE
+Switzerland,746,170639.0,7.45,CH
+United Kingdom,729,128720.0,7.44,GB
+United States,724,146833.0,7.57,US
